@@ -28,14 +28,19 @@
 
 | Project | What it does |
 | --- | --- |
-| ✂️ [SplittingYOLO](https://github.com/ntuanh/SplittingYOLO) | Splits a YOLO model across devices to cut RAM & VRAM usage |
+| ✂️ [SplittingYOLO](https://github.com/ntuanh/SplittingYOLO) | Splits a YOLO model across devices to boost inference throughput |
 | 🌐 [SI-studio](https://github.com/ntuanh/SI-studio) | Simulates & visualizes distributed AI inference |
 | ♟️ [AI-ChessMate](https://github.com/ntuanh/AI-ChessMate) | Reads a real chessboard, analyzes with Stockfish, explains moves with an LLM |
 | 🌲 [ForestGuard-DCAM](https://github.com/ntuanh/ForestGuard-DCAM) | Desktop app in C# + MySQL (Applied Software Engineering) |
 | 🚗 [ESP32Car](https://github.com/ntuanh/ESP32Car) | WiFi robot car you drive from a phone browser |
-| 📚 [MyVocab](https://github.com/ntuanh/MyVocab) | AI-powered English vocab app with quizzes ⭐ |
 
 👉 See everything [here](https://github.com/ntuanh?tab=repositories)
+
+### 🏆 GitHub ranking
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=ntuanh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" alt="GitHub trophies" />
+</p>
 
 ### 📈 GitHub streak
 
